@@ -1,0 +1,1 @@
+[Next generation echolink for telecommunication.The CEO and Founder Abdi karim is happy to release new softare to the public for daily use , due to cheap tranasction fee, echolink company is happy to move foward and make the transaction easier](https://echo-link.ai.studio/)Welcome to the echolink-telecomunication wiki!
